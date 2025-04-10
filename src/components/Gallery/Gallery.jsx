@@ -18,7 +18,7 @@ const Gallery = () => {
   const handleLike = (id) => {
     if (!likedItems[id]) {
       setLikedItems(prev => ({ ...prev, [id]: true }));
-      toast.success("Added to favorites!");
+      toast.success("Added to favorites Section! Successfully!!");
     }
   };
 
@@ -26,7 +26,7 @@ const Gallery = () => {
     const updated = { ...likedItems };
     delete updated[id];
     setLikedItems(updated);
-    toast.info("Removed from favorites");
+    toast.info("Removed from favorites Section!");
   };
 
   const totalBidAmount = Object.keys(likedItems).reduce((total, id) => {
@@ -42,7 +42,6 @@ const Gallery = () => {
       <p className='text-xl mb-6'>Discover and bid on extraordinary items</p>
 
       <div className='flex gap-5'>
-        {/* Left: Auction Table */}
         <div className='w-2/3 rounded-4xl'>
           <div className="overflow-x-auto rounded-box border border-base-content/5 bg-base-100">
             <table className="table">
@@ -82,7 +81,6 @@ const Gallery = () => {
           </div>
         </div>
 
-        {/* Right: Favorites Panel */}
         <div className='w-1/3 rounded-box border border-base-content/5 bg-base-100 h-fit'>
           <div className='p-7'>
             <h2 className='flex justify-center py-4 items-center gap-2 text-lg font-semibold mb-4 border-b'>
@@ -97,7 +95,7 @@ const Gallery = () => {
                       <img src={item?.image} alt={item?.title} className='w-12 h-12 rounded object-cover' />
                       <div className='flex-1'>
                         <p className='text-sm font-bold'>{item?.title}</p>
-                        <p className='text-xs text-gray-500'>${item?.currentBidPrice?.toFixed(2)}</p>
+                        <p className='text-sm font-semibold text-gray-600'>${item?.currentBidPrice?.toFixed(2)}</p>
                         <p>Bids: {item?.bidsCount}</p>
                       </div>
                       <button
