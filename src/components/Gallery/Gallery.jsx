@@ -84,8 +84,8 @@ const Gallery = () => {
 
         {/* Right: Favorites Panel */}
         <div className='w-1/3 rounded-box border border-base-content/5 bg-base-100 h-fit'>
-          <div className='p-4'>
-            <h2 className='flex items-center gap-2 text-lg font-semibold mb-4'>
+          <div className='p-7'>
+            <h2 className='flex justify-center py-4 items-center gap-2 text-lg font-semibold mb-4 border-b'>
               <GoHeart size={23} /> Favorite Items
             </h2>
             {showFavorites ? (
@@ -98,6 +98,7 @@ const Gallery = () => {
                       <div className='flex-1'>
                         <p className='text-sm font-bold'>{item?.title}</p>
                         <p className='text-xs text-gray-500'>${item?.currentBidPrice?.toFixed(2)}</p>
+                        <p>Bids: {item?.bidsCount}</p>
                       </div>
                       <button
                         onClick={() => handleRemove(id)}
