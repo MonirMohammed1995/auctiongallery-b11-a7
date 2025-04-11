@@ -13,7 +13,7 @@ const Banner = () => {
           
         </div>
         <div className=" text-white">
-          <div className="text-left">
+          <div className="">
             <h1 className="mb-5 text-5xl font-bold">Bid on Unique Items from <br/>Around the World</h1>
             <p className="mb-5">
             Discover rare collectibles, luxury goods, and vintage treasures in our curated auctions
