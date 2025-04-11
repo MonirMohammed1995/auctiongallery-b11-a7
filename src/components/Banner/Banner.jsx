@@ -3,7 +3,7 @@ const Banner = () => {
   return (
     <div>
       <div
-        className="hero min-h-screen scale-y-100"
+        className="relative min-h-screen bg-cover bg-center"
         style={{
           backgroundImage:
             "url(../image/Banner-min.jpg)",
@@ -12,7 +12,7 @@ const Banner = () => {
         <div className="hero-overlay">
           
         </div>
-        <div className=" text-white">
+        <div className="relative z-10 pl-24 flex items-center pt-40 text-white">
           <div className="">
             <h1 className="mb-5 text-5xl font-bold">Bid on Unique Items from <br/>Around the World</h1>
             <p className="mb-5">
